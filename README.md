@@ -1,17 +1,17 @@
-# GSO-Net
+# GSO-SOP
 
-**GSO-Net** is a large-scale benchmark for visual **Standard Operating Procedure (SOP) understanding** under **sparse industrial polling**.
+**GSO-SOP** is a large-scale benchmark for visual **Standard Operating Procedure (SOP) understanding** under **sparse industrial polling**.
 
-> GSO-Net studies SOP understanding in realistic industrial deployment, where procedural status must be inferred from incomplete observations and localized operational evidence rather than dense temporal continuity.
+> GSO-SOP studies SOP understanding in realistic industrial deployment, where procedural status must be inferred from incomplete observations and localized operational evidence rather than dense temporal continuity.
 
-GSO-Net focuses on **petrochemical unloading scenarios** and is designed for **engineering-oriented industrial vision**. The benchmark evaluates whether current models can recover reliable procedural meaning from localized state evidence under practical constraints such as sparse polling, small critical targets, and long-tailed operational states.
+GSO-SOP focuses on **petrochemical unloading scenarios** and is designed for **engineering-oriented industrial vision**. The benchmark evaluates whether current models can recover reliable procedural meaning from localized state evidence under practical constraints such as sparse polling, small critical targets, and long-tailed operational states.
 ![showdataset](https://github.com/user-attachments/assets/1c150c48-0418-4cfd-b5a2-a023ffa000d4)
 
 ---
 
 ## Overview
 
-GSO-Net adopts a hierarchical annotation framework that links:
+GSO-SOP adopts a hierarchical annotation framework that links:
 
 - **9 macroscopic procedural steps**
 - **15 microscopic operational states**
@@ -19,7 +19,7 @@ GSO-Net adopts a hierarchical annotation framework that links:
 It supports two benchmark tasks:
 
 - **Task 1: Joint Step-State Detection**  
-  The core task of GSO-Net. Models jointly detect microscopic operational states and macroscopic procedural steps.
+  The core task of GSO-SOP. Models jointly detect microscopic operational states and macroscopic procedural steps.
 
 - **Task 2: Frame-Level Step Classification**  
   A diagnostic reference task. Models classify macroscopic SOP steps from global visual evidence only, without explicit localized state grounding.
@@ -90,17 +90,17 @@ This task is intentionally weaker than Task 1 and is used to show the limitation
 
 ---
 
-## Why GSO-Net?
+## Why GSO-SOP?
 
 Existing industrial benchmarks mainly focus on anomaly detection, object presence, or dense procedural parsing.  
-GSO-Net instead targets **hazardous SOP understanding under sparse industrial polling**, where:
+GSO-SOP instead targets **hazardous SOP understanding under sparse industrial polling**, where:
 
 - many decisive cues are **small and localized**
 - operational states are **long-tailed**
 - adjacent procedural stages may appear **globally similar**
 - step boundaries often depend on **functional state transitions** rather than large scene changes
 
-GSO-Net is therefore intended as both a **challenging benchmark** and a **diagnostic platform** for future research on fine-grained state perception, sparse temporal reasoning, visual state machines, and engineering-oriented industrial vision.
+GSO-SOP is therefore intended as both a **challenging benchmark** and a **diagnostic platform** for future research on fine-grained state perception, sparse temporal reasoning, visual state machines, and engineering-oriented industrial vision.
 
 ---
 
@@ -128,9 +128,9 @@ GSO-Net/
 
 ## License
 
-The **GSO-Net dataset, annotations, and documentation** are licensed under **CC BY-NC 4.0**.
+The **GSO-SOP dataset, annotations, and documentation** are licensed under **CC BY-NC 4.0**.
 
-<a href="https://github.com/yuxieHarrison/GSO-Net">GSO-Net dataset, annotations, and documentation</a> © 2026 by <a href="https://github.com/yuxieHarrison">Yu Xie</a> and Bangshu Xiong is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" style="max-width:1em;max-height:1em;margin-left:.2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" style="max-width:1em;max-height:1em;margin-left:.2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC" style="max-width:1em;max-height:1em;margin-left:.2em;">
+<a href="https://github.com/yuxieHarrison/GSO-SOP">GSO-SOP dataset, annotations, and documentation</a> © 2026 by <a href="https://github.com/yuxieHarrison">Yu Xie</a> and Bangshu Xiong is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" style="max-width:1em;max-height:1em;margin-left:.2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" style="max-width:1em;max-height:1em;margin-left:.2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC" style="max-width:1em;max-height:1em;margin-left:.2em;">
 
 For commercial use, licensing inquiries, or permissions beyond the scope of this license, please contact the authors.
 
